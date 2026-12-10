@@ -1,0 +1,35 @@
+.footer {
+  background-color: var(--charcoal);
+  color: #e5e7eb;
+  padding: 2.5rem 2rem 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto 1.5rem;
+}
+
+.footer h3,
+.footer h4 {
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.footer a {
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid #374151;
+  padding-top: 1rem;
+}
