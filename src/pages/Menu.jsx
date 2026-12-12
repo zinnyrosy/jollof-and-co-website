@@ -3,11 +3,13 @@ import { DISHES, CATEGORIES } from "../data/dishes";
 import CategoryFilter from "../components/menuComponent/CategoryFilter";
 import SearchBox from "../components/menuComponent/SearchBox";
 import DishCard from "../components/menuComponent/DishCard";
+import DishModal from "../components/menuComponent/DishModal";
 import "../assets/css/menu.css";
 
 function Menu() {
   const [category, setCategory] = useState("All");
   const [search, setSearch] = useState("");
+  const [selectedDish, setSelectedDish] = useState(null);
 
   const filteredDishes = DISHES.filter((dish) => {
     const matchesCategory = category === "All" || dish.category === category;
@@ -34,9 +36,17 @@ function Menu() {
       ) : (
         <div className="menu-grid">
           {filteredDishes.map((dish) => (
-            <DishCard key={dish.id} dish={dish} />
+            <DishCard
+              key={dish.id}
+              dish={dish}
+              onOpen={() => setSelectedDish(dish)}
+            />
           ))}
         </div>
+      )}
+
+      {selectedDish && (
+        <DishModal dish={selectedDish} onClose={() => setSelectedDish(null)} />
       )}
     </section>
   );

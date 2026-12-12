@@ -13,7 +13,9 @@ function DishCard({ dish, onOpen }) {
         onClick={onOpen}
       />
       <div className="dish-body">
-        <h3 className="dish-name">{dish.name}</h3>
+        <h3 className="dish-name" onClick={onOpen}>
+          {dish.name}
+        </h3>
         <p className="dish-price">{formatPrice(dish.price)}</p>
         <p className="dish-desc">{dish.description}</p>
         <WhatsAppButton text="Order on WhatsApp" link={dishOrderLink(dish)} />
