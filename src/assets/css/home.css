@@ -57,3 +57,82 @@
     font-size: 2rem;
   }
 }
+.section {
+  padding: 3.5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-alt {
+  max-width: none;
+  background: #ffffff;
+}
+
+.section-alt > * {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--green);
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.section-action {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.reason-card {
+  background: var(--cream);
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.reason-card h3 {
+  margin-bottom: 0.5rem;
+  color: var(--green);
+}
+
+.review-name {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+}
+
+.hours-box {
+  text-align: center;
+  font-size: 1.1rem;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.cta {
+  background: var(--green);
+  color: #ffffff;
+  text-align: center;
+  padding: 3.5rem 2rem;
+}
+
+.cta h2 {
+  margin-bottom: 1.5rem;
+}

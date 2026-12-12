@@ -2,6 +2,11 @@ import { Link } from "react-router-dom";
 import { BUSINESS } from "../data/config";
 import { chatLink } from "../utils/whatsapp";
 import WhatsAppButton from "../components/GeneralComponent/WhatsAppButton";
+import FeaturedDishes from "../components/homeComponent/FeaturedDishes";
+import WhyChooseUs from "../components/homeComponent/WhyChooseUs";
+import OpeningHours from "../components/homeComponent/OpeningHours";
+import Testimonials from "../components/homeComponent/Testimonials";
+import CallToAction from "../components/homeComponent/CallToAction";
 import "../assets/css/home.css";
 
 function Home() {
@@ -27,6 +32,12 @@ function Home() {
           </div>
         </div>
       </section>
+
+      <FeaturedDishes />
+      <WhyChooseUs />
+      <OpeningHours />
+      <Testimonials />
+      <CallToAction />
     </>
   );
 }
