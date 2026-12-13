@@ -8,12 +8,14 @@ import OpeningHours from "../components/homeComponent/OpeningHours";
 import Testimonials from "../components/homeComponent/Testimonials";
 import CallToAction from "../components/homeComponent/CallToAction";
 import "../assets/css/home.css";
+import OpenBadge from "../components/GeneralComponent/OpenBadge";
 
 function Home() {
   return (
     <>
       <section className="hero">
         <div className="hero-content">
+          <OpenBadge />
           <h1>{BUSINESS.name}</h1>
           <p className="hero-tagline">{BUSINESS.tagline}</p>
           <p className="hero-text">

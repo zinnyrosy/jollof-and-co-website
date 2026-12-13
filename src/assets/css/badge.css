@@ -1,0 +1,17 @@
+.open-badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.is-open {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.is-closed {
+  background: #fee2e2;
+  color: #b91c1c;
+}

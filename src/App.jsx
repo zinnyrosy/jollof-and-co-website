@@ -6,7 +6,7 @@ import Menu from "./pages/Menu";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import FloatingWhatsApp from "./components/layout/FloatingWhatsApp";
-
+import NotFound from "./pages/NotFound";
 function App() {
   return (
     <div className="app">
@@ -17,6 +17,7 @@ function App() {
           <Route path="/menu" element={<Menu />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />
