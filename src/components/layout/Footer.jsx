@@ -1,4 +1,5 @@
 import { BUSINESS } from "../../data/config";
+import { chatLink } from "../../utils/whatsapp";
 import "../../assets/css/footer.css";
 
 function Footer() {
@@ -29,6 +30,11 @@ function Footer() {
           <a href={BUSINESS.instagram} target="_blank" rel="noreferrer">
             Instagram
           </a>
+          <p>
+            <a href={chatLink()} target="_blank" rel="noreferrer">
+              Chat with us on WhatsApp
+            </a>
+          </p>
         </div>
       </div>
 

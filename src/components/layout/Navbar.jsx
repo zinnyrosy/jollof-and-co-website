@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { BUSINESS } from "../../data/config";
+import { chatLink } from "../../utils/whatsapp";
 import "../../assets/css/navbar.css";
 
 function Navbar() {
@@ -25,6 +26,15 @@ function Navbar() {
           <NavLink to="/contact">Contact</NavLink>
         </li>
       </ul>
+
+      <a
+        href={chatLink()}
+        target="_blank"
+        rel="noreferrer"
+        className="navbar-order"
+      >
+        Order on WhatsApp
+      </a>
     </nav>
   );
 }
