@@ -9,8 +9,10 @@ import Testimonials from "../components/homeComponent/Testimonials";
 import CallToAction from "../components/homeComponent/CallToAction";
 import "../assets/css/home.css";
 import OpenBadge from "../components/GeneralComponent/OpenBadge";
+import { usePageTitle } from "../utils/usePageTitle";
 
-function Home() {
+function Menu() {
+  usePageTitle("Menu");
   return (
     <>
       <section className="hero">

@@ -5,8 +5,10 @@ import SearchBox from "../components/menuComponent/SearchBox";
 import DishCard from "../components/menuComponent/DishCard";
 import DishModal from "../components/menuComponent/DishModal";
 import "../assets/css/menu.css";
+import { usePageTitle } from "../utils/usePageTitle";
 
 function Menu() {
+  usePageTitle("Menu");
   const [category, setCategory] = useState("All");
   const [search, setSearch] = useState("");
   const [selectedDish, setSelectedDish] = useState(null);

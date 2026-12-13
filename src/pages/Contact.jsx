@@ -3,8 +3,10 @@ import { BUSINESS } from "../data/config";
 import { chatLink } from "../utils/whatsapp";
 import WhatsAppButton from "../components/GeneralComponent/WhatsAppButton";
 import "../assets/css/contact.css";
+import { usePageTitle } from "../utils/usePageTitle";
 
-function Contact() {
+function Menu() {
+  usePageTitle("Menu");
   const [form, setForm] = useState({ name: "", contact: "", message: "" });
   const [status, setStatus] = useState(""); // "", "sending", "success", "error"
   const [error, setError] = useState("");

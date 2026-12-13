@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { BUSINESS } from "../data/config";
+import { usePageTitle } from "../utils/usePageTitle";
 import "../assets/css/about.css";
 
 const HIGHLIGHTS = [
@@ -21,6 +22,8 @@ const HIGHLIGHTS = [
 ];
 
 function About() {
+  usePageTitle("About");
+
   return (
     <section className="about-page">
       <h1 className="about-title">About {BUSINESS.shortName}</h1>
