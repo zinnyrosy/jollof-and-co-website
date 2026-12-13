@@ -1,0 +1,84 @@
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.about-title {
+  text-align: center;
+  color: var(--green);
+  margin-bottom: 2rem;
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.about-story p + p {
+  margin-top: 1rem;
+}
+
+.about-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #e5e7eb;
+}
+
+.about-sub {
+  text-align: center;
+  color: var(--green);
+  margin: 2.5rem 0 1.25rem;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.highlight-icon {
+  font-size: 2rem;
+}
+
+.highlight-card h3 {
+  margin: 0.5rem 0;
+  color: var(--green);
+}
+
+.hours-table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.hours-table td {
+  padding: 0.9rem 1.5rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.about-cta {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 800px) {
+  .about-story {
+    grid-template-columns: 1fr 1fr;
+  }
+}
