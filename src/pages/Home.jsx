@@ -1,18 +1,19 @@
 import { Link } from "react-router-dom";
 import { BUSINESS } from "../data/config";
 import { chatLink } from "../utils/whatsapp";
+import { usePageTitle } from "../utils/usePageTitle";
 import WhatsAppButton from "../components/GeneralComponent/WhatsAppButton";
+import OpenBadge from "../components/GeneralComponent/OpenBadge";
 import FeaturedDishes from "../components/homeComponent/FeaturedDishes";
 import WhyChooseUs from "../components/homeComponent/WhyChooseUs";
 import OpeningHours from "../components/homeComponent/OpeningHours";
 import Testimonials from "../components/homeComponent/Testimonials";
 import CallToAction from "../components/homeComponent/CallToAction";
 import "../assets/css/home.css";
-import OpenBadge from "../components/GeneralComponent/OpenBadge";
-import { usePageTitle } from "../utils/usePageTitle";
 
-function Menu() {
-  usePageTitle("Menu");
+function Home() {
+  usePageTitle("");
+
   return (
     <>
       <section className="hero">

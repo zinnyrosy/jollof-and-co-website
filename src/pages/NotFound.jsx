@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
-import "../assets/css/notfound.css";
 import { usePageTitle } from "../utils/usePageTitle";
+import "../assets/css/notfound.css";
 
-function Menu() {
-  usePageTitle("Menu");
+function NotFound() {
+  usePageTitle("Page not found");
+
   return (
     <section className="notfound">
       <h1>404</h1>

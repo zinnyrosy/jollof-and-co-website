@@ -5,8 +5,8 @@ import WhatsAppButton from "../components/GeneralComponent/WhatsAppButton";
 import "../assets/css/contact.css";
 import { usePageTitle } from "../utils/usePageTitle";
 
-function Menu() {
-  usePageTitle("Menu");
+function Contact() {
+  usePageTitle("Contact");
   const [form, setForm] = useState({ name: "", contact: "", message: "" });
   const [status, setStatus] = useState(""); // "", "sending", "success", "error"
   const [error, setError] = useState("");
