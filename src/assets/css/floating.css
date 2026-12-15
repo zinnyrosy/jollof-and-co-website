@@ -16,3 +16,9 @@
 .floating-wa:hover {
   transform: scale(1.05);
 }
+@media (max-width: 600px) {
+  .floating-wa {
+    padding: 0.7rem 1rem;
+    font-size: 0.9rem;
+  }
+}
