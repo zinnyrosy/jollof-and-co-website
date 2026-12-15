@@ -25,6 +25,7 @@ A mobile-friendly restaurant website for a Lagos kitchen, where customers browse
 - Open now / Closed badge based on opening hours and the current time
 - Friendly 404 page
 - Mobile hamburger menu and a page title for each page
+- Compact floating WhatsApp button on phones
 
 ## Inspiration
 
